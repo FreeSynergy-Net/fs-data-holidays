@@ -4,7 +4,7 @@ A data package of public-holiday rules by region (country and subdivision). It h
 
 ## Licence of the data
 
-The rules in this package come from the project `date-holidays` by commenthol (code under the ISC licence), whose holiday data is licensed **CC BY-SA 3.0** and is largely derived from Wikipedia (this is from a first survey and is confirmed again before the first import, see CHECKLIST.md). This package is therefore under **Creative Commons Attribution-ShareAlike 3.0 Unported** (see `LICENSE-CC-BY-SA-3.0.txt` and `NOTICE.md`). Share-alike binds this data and our changes to it only: it does not bind any code that reads the data. Our code lives in other repos under its own licences; no rule text is copied into a code repo, and local corrections of the rules stay here, under the same licence.
+The rules in this package come from the project `date-holidays` by commenthol (code under the ISC licence). Its data is derived largely from Wikipedia and is licensed under a Creative Commons Attribution-ShareAlike licence, **but the upstream files disagree about the version**: its README says CC BY-SA 3.0 for `holidays.json` and `data/countries/*.yaml`, while its `LICENSE` file says CC BY-SA 4.0 for `holidays.yaml` and lists "CC BY-SA 3.0 Attributions". Until this is clarified (see CHECKLIST.md) this package treats the data as **CC BY-SA 3.0**, the stricter of the two, and holds the 3.0 legal text (`LICENSE-CC-BY-SA-3.0.txt`, see also `NOTICE.md`). Share-alike binds this data and our changes to it only: it does not bind any code that reads the data. Our code lives in other repos under its own licences; no rule text is copied into a code repo, and local corrections of the rules stay here, under the same licence.
 
 ## Status
 

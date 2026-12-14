@@ -4,7 +4,7 @@ Idea: holidays data = the rule-based public-holiday data of `date-holidays`, kep
 
 These are the open items for this repo.
 
-- [ ] OB-0: confirm the source and its licence (date-holidays rules: ISC code, CC BY-SA 3.0 data); decide the import form (our named data with a licence object per rule set).
+- [ ] OB-0: resolve the licence conflict in the source: README says CC BY-SA 3.0 for `holidays.json` and `data/countries/*.yaml`, LICENSE says CC BY-SA 4.0 for `holidays.yaml` and lists CC BY-SA 3.0 attributions. Ask upstream (a request from the person's own profile, never from the bot) and scan the per-file headers of the countries we import; until answered nothing is imported. Then decide the import form (our named data with a licence object per rule set).
 - [ ] OB-2: first rule sets: DE (all Laender), AT, CH, US (all states), imported from the source with attribution; the importer lives in fs-module-observance, this repo holds only data.
 - [ ] Package notes (metainfo description, README, licence object) name the licence, the source and that share-alike binds the data only.
 - [ ] Local corrections of rules are records in this package under the same licence, never code elsewhere.
