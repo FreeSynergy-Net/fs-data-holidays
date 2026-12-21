@@ -13,3 +13,9 @@ These are the open items for this repo.
 - [ ] Cross-check the rules against a second, independently licensed source in tests (no code from it in our tree).
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. Cross-check rules against a second independent source · Tests compare with a second, independently licensed source; no code from it enters our tree
+- [ ] 21.12. Import first rule sets DE, AT, CH, US · All German states, Austria, Swiss cantons and US states, imported with attribution; the importer lives in fs-module-observance, this repo holds data only
+- [ ] 21.12. Keep the package on CC BY-SA 3.0 · Recorded decision of 14.12.2026: the README licence wins and NOTICE.md names both upstream statements; the checkbox is still unticked (decision needed)
+- [ ] 21.12. Package notes name licence and source · Metainfo description, README and licence object must name the licence, the source and that share-alike binds the data only
+- [ ] 21.12. Resolve the licence conflict with upstream · README says CC BY-SA 3.0, LICENSE says CC BY-SA 4.0 for holidays.yaml; ask upstream from a personal profile, never from the bot; nothing is imported until answered
+- [ ] 21.12. Scan per-file attribution headers of imported countries · Check the DE, AT, CH and US data files for their own attribution lines and keep each one with its file, because none was found in these four
