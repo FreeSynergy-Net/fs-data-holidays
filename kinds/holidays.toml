@@ -1,0 +1,28 @@
+# The kinds of repository that the holiday data sources need (file form of fs-module-repositories). Our own signed package carries this file; the file holds no
+# provenance, the host decides it from the signature it checked. Every entry is read only: nothing is ever written to a data source, and `signature-required = false`
+# is what a foreign, unsigned source is (so only a kind that our signed package contributes may widen the trust this way).
+
+# Per-year public-holiday lists: OpenHolidays (ODbL 1.0, CSV or JSON) and Nager.Date (data licence unstated). Which source a person switches on is a record of
+# this kind plus its licence record (observance module); an unstated or conflicting licence can never be activated.
+[[kind]]
+name = "holiday-list"
+address-types = ["internet-address"]
+schemes = ["https"]
+format = "holiday-list"
+tree = false
+refresh = 604800
+writable = false
+local-server-allowed = false
+signature-required = false
+
+# Holiday items fetched from Wikidata (CC0) by a fetch step and a mapping; read on request only.
+[[kind]]
+name = "fetch-source"
+address-types = ["internet-address"]
+schemes = ["https"]
+format = "wikidata-items"
+tree = false
+refresh = "manual"
+writable = false
+local-server-allowed = false
+signature-required = false
