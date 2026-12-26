@@ -17,7 +17,7 @@ signature-required = false
 
 # Holiday items fetched from Wikidata (CC0) by a fetch step and a mapping; read on request only.
 [[kind]]
-name = "fetch-source"
+name = "wikidata-fetch"
 address-types = ["internet-address"]
 schemes = ["https"]
 format = "wikidata-items"
